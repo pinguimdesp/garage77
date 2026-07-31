@@ -23,12 +23,6 @@ Este projeto foi desenvolvido com o objetivo de praticar a personalização de i
 
 O principal objetivo deste projeto foi aprofundar os conhecimentos em Bootstrap, aprendendo a adaptar seus componentes para desenvolver interfaces modernas, organizadas e personalizadas, sem depender exclusivamente do estilo padrão da biblioteca.
 
-## Amostra do Site
-
-<img width="764" height="408" alt="image" src="https://github.com/user-attachments/assets/14b30042-30f6-4aa0-add2-c9db0d6b5ebc" />
-
-
-
 ##  Como executar
 
 1. Clone este repositório:
