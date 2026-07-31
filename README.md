@@ -23,15 +23,9 @@ Este projeto foi desenvolvido com o objetivo de praticar a personalização de i
 
 O principal objetivo deste projeto foi aprofundar os conhecimentos em Bootstrap, aprendendo a adaptar seus componentes para desenvolver interfaces modernas, organizadas e personalizadas, sem depender exclusivamente do estilo padrão da biblioteca.
 
-##  Como executar
+##  Link do Site
 
-1. Clone este repositório:
-
-   https://github.com/pinguimdesp/garage77.git
-   
-2. Acesse a pasta do projeto.
-
-3. Abra o arquivo `index.html` em seu navegador.
+ https://pinguimdesp.github.io/garage77/
 
 
 ##  Aprendizados
